@@ -1,0 +1,2 @@
+category.tsx
+create category schema
